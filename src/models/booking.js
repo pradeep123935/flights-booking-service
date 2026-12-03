@@ -15,6 +15,7 @@ module.exports = (sequelize, DataTypes) => {
   }
   Booking.init(
     {
+      requestId: { type: DataTypes.UUID, unique: true },
       flightId: {
         type: DataTypes.INTEGER,
         allowNull: false,
